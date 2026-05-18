@@ -1,0 +1,16 @@
+server:
+  port: 5002
+
+spring:
+  application:
+    name: airline-core-services
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/airline_core_db?createDatabaseIfNotExist=true
+    username: root
+    password: Is@060106
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
